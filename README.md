@@ -1,17 +1,24 @@
-# SESIPISCINAPRO - Gestão de Balneabilidade
+# 🏊‍♂️ SESI AquaControl PRO
+**Sistema de Gestão de Balneabilidade e Tratamento de Piscinas**
 
-Sistema desenvolvido para automação do controle de qualidade da água nas piscinas do **SESI Araras**. Projeto integrador para os cursos de ADS/DSM.
+Este projeto foi desenvolvido para automatizar e profissionalizar o controle da qualidade da água das piscinas do **SESI Araras**. O sistema substitui as marcações manuais, permitindo registros precisos e acesso remoto aos dados de qualquer lugar.
 
 ### 🚀 Funcionalidades Principais
-* **Registro Bi-horário:** Controle rigoroso de pH, Cloro e Temperaturas.
-* **Segurança por PIN:** Autenticação individual para cada técnico.
-* **Baixa de Estoque Automática:** Gestão de insumos químicos em tempo real.
-* **Monitoramento Quinzenal:** Campos específicos para Alcalinidade e Dureza.
+* **Aferição Diária:** Registro bi-horário de pH, Cloro e Temperaturas (Ambiente e Água).
+* **Controle Quinzenal:** Monitoramento técnico de Alcalinidade, Dureza e Ácido Cianúrico.
+* **Gestão de Estoque:** Baixa automática de insumos (estoque giratório) ao realizar correções químicas.
+* **Inteligência de Status:** O sistema identifica automaticamente se os parâmetros estão dentro das normas ou se precisam de ajuste.
+* **Comunicação Rápida:** Integração com WhatsApp para envio de alertas e geração de relatórios em PDF.
 
 ### 🛠️ Tecnologias Utilizadas
-* **PHP 8 & MySQL:** Lógica de servidor e banco de dados relacional.
-* **Bootstrap 5:** Interface responsiva para uso em tablets e smartphones.
-* **Git/GitHub:** Controle de versão e portfólio.
+* **Backend:** PHP 8.x
+* **Banco de Dados:** MySQL (db_sesiaqua_oficial)
+* **Frontend:** HTML5, CSS3 e Bootstrap 5 (Design Responsivo para Celular e PC)
+* **Controle de Versão:** Git / GitHub
+* **Ambiente de Desenvolvimento:** Linux Ubuntu 22.04 LTS
+
+### 👨‍💻 Desenvolvedor
+**Vagner** *Estudante de Multiplatform Software Development (FATEC Araras) e Análise e Desenvolvimento de Sistemas (Claretiano).*
 
 ---
-**Desenvolvido por Vagner Luiz** - Estudante de Tecnologia (FATEC Araras / Claretiano).
+*Projeto desenvolvido para otimização de processos no SESI Araras.*
